@@ -30,6 +30,8 @@ To run mongodb in a container, use the [`docker-compose.yml`](https://github.com
 ```bash
 docker-compose up --build
 ```
+Please ensure that `docker` or `docker-compose` has been installed. Installation instruction can be found [here](https://docs.docker.com/compose/install/).
+
 This should provide a sufficient interface for the api to interact with 
 
 Regardless of which method you use, you'll need to create a directory for mongo to write to (well, as long as you want your data to persist). This is typically `/data/db` and so you'll want to create that and ensure that mongo has write permissions to it.
