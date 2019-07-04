@@ -41,6 +41,8 @@ mkdir -p /data/db
 chown -R `id -un` /data/db
 ```
 
+### Start service
+
 If you use **option 1**, you should start the api by running:
 
 ```bash
