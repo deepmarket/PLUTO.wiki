@@ -25,12 +25,16 @@ You have two options here:
 To install mongodb locally, head over to the [mongo](https://docs.mongodb.com/manual/tutorial/#installation) installation guide and follow the steps there to get set up properly.
 
 * Run mongodb in a docker container - preferred method.
+###### Notice: Please ensure that `docker` or `docker-compose` has been installed. Installation instruction can be found [here](https://docs.docker.com/compose/install/).
 
 To run mongodb in a container, use the [`docker-compose.yml`](https://github.com/deepmarket/api/blob/develop/docker-compose.yml) file and run:
+1. start up docker:
+Recommend use [Docker Desktop](https://www.docker.com/get-started).
+2. start up service:
 ```bash
 docker-compose up --build
 ```
-Please ensure that `docker` or `docker-compose` has been installed. Installation instruction can be found [here](https://docs.docker.com/compose/install/).
+
 
 This should provide a sufficient interface for the api to interact with 
 
