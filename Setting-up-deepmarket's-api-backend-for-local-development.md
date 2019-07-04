@@ -58,7 +58,7 @@ If you use **option 2** to run mongodb in a container, use the [`docker-compose.
 docker-compose up --build
 ```
 
-This should provide a sufficient interface for the api to interact with .
+This should provide a sufficient interface for the api to interact with.
 
 You should see it print some basic diagnostic information to `stdout` which will give you an indication of whether the operation was successful or not.
 
