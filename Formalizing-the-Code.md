@@ -5,8 +5,6 @@
 
 """
 
-# Library import
-
 # External library import
 
 # (1 empty line)
