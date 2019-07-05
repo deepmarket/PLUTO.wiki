@@ -8,7 +8,9 @@
 # Library import
 
 # External library import
+
 # (1 empty line)
+
 # Internal library import
 
 # Import Example:
@@ -16,6 +18,7 @@ from xxx import xxx
 import xxx as xxx
 
 # (2 empty line)
+
 class xxx(xxx):
 
     # (4 spaces or 1 tab)
